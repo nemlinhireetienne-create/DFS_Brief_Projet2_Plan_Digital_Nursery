@@ -247,28 +247,25 @@
                 <h2>CONTACTEZ-NOUS</h2>
                 <p>Pour toute information complémentaire, écrivez-nous.</p>
 
-                <form action="#" method="post">
+                <form id="formulaire">
                     <div class="champ-formulaire">
                         <label for="nom">Nom et prénom</label>
-                        <input type="text" id="nom" name="nom"
-                               placeholder="Entrez votre nom" required>
+                        <input type="text" id="nom" name="nom" placeholder="Entrez votre nom" required>
                     </div>
 
                     <div class="champ-formulaire">
                         <label for="email">Adresse e-mail</label>
-                        <input type="email" id="email" name="email"
-                               placeholder="Entrez votre adresse e-mail" required>
+                        <input type="email" id="email" name="email" placeholder="Entrez votre adresse e-mail" required>
                     </div>
 
                     <div class="champ-formulaire">
-                        <label for="message">Votre message</label>
-                        <textarea id="message" name="message"
-                                  rows="5" placeholder="Écrivez votre message..."
-                                  required></textarea>
+                        <label for="commentaire">Votre message</label>
+                        <textarea id="commentaire" name="message" rows="5" placeholder="Écrivez votre message..." required></textarea>
                     </div>
 
                     <button type="submit">Envoyer</button>
                 </form>
+                <ol id="liste-commentaires"> </ol>
             </div>
         </section>
 
@@ -298,6 +295,6 @@
         </div>
 
     </footer>
-
+<script src="App.js"></script>
 </body>
 </html>
