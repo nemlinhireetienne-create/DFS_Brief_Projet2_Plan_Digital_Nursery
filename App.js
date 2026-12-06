@@ -27,8 +27,7 @@ formulaire.addEventListener("submit", function (evenement) {
 
     // Récupération et affichage des informations
     nouvelElement.textContent =
-        nom.value.trim() + " | " +
-        email.value.trim() + " | " +
+        nom.value.trim() + " | " +        email.value.trim() + " | " +
         commentaire.value.trim();
 
     // Ajouter le commentaire en bas de la liste
