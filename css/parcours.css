@@ -1,7 +1,5 @@
 
-/* ==============================
-   STYLE GÉNÉRAL
-============================== */
+/* STYLE GÉNÉRAL */
 
 * {
     margin: 0;
@@ -38,12 +36,10 @@ section {
 }
 
 
-/* ==============================
-   EN-TÊTE ET NAVIGATION
-============================== */
+/* EN-TÊTE ET NAVIGATION */
 
 .entete {
-    background-color: #174b2b;
+    background-color: #C9AD82;
     padding: 12px 5%;
     position: sticky;
     top: 0;
@@ -73,7 +69,7 @@ section {
 }
 
 .navigation a {
-    color: white;
+    color: #174b2b;
     text-decoration: none;
     font-size: 17px;
     font-weight: bold;
@@ -85,9 +81,7 @@ section {
 }
 
 
-/* ==============================
-   INTRODUCTION
-============================== */
+/* INTRODUCTION */
 
 .introduction {
     max-width: 1150px;
@@ -108,9 +102,7 @@ section {
 }
 
 
-/* ==============================
-   SECTION DES ÉTAPES
-============================== */
+/* SECTION DES ÉTAPES */
 
 .section-etapes {
     max-width: 1200px;
@@ -143,9 +135,7 @@ section {
 }
 
 
-/* ==============================
-   PHOTOS DES ÉTAPES
-============================== */
+/* PHOTOS DES ÉTAPES */
 
 .galerie-etape {
     min-width: 0;
@@ -175,9 +165,7 @@ section {
 }
 
 
-/* ==============================
-   VIDÉOS
-============================== */
+/* VIDÉOS */
 
 .galerie-etape video {
     width: 100%;
@@ -193,9 +181,7 @@ section {
 }
 
 
-/* ==============================
-   DESCRIPTION DES ÉTAPES
-============================== */
+/* DESCRIPTION DES ÉTAPES */
 
 .description-etape {
     background-color: #e2eee0;
@@ -217,9 +203,7 @@ section {
 }
 
 
-/* ==============================
-   GALERIE DES VARIÉTÉS
-============================== */
+/*GALERIE DES VARIÉTÉ */
 
 .section-varietes {
     max-width: 1200px;
@@ -244,13 +228,13 @@ section {
     background-color: white;
     padding: 10px;
     border-radius: 12px;
-    overflow: hidden;
+ overflow: hidden;
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 2s ease, box-shadow 0.3s ease;
 }
 
 .carte-variete:hover {
-    transform: translateY(-5px);
+    transform: translateY(10px);
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
 }
 
@@ -278,9 +262,7 @@ section {
 }
 
 
-/* ==============================
-   FORMULAIRE DE CONTACT
-============================== */
+/* FORMULAIRE DE CONTACT */
 
 .section-contact {
     padding: 35px 20px;
@@ -361,43 +343,38 @@ section {
 }
 
 
-/* ==============================
-   PIED DE PAGE
-============================== */
+/* PIED DE PAGE */
+
 
 .pied-page {
-    background-color: #123d25;
+    background-color: #063B29;
     color: white;
+    padding: 25px 10px;
     text-align: center;
-    padding: 25px 15px;
-    font-size: 15px;
 }
 
-.pied-page p {
-    margin: 5px;
+.pied-page h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
 }
 
+.liens-pied-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
 
-/* ==============================
-   ADAPTATION TABLETTES
-============================== */
+.liens-pied-page a {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
 
-@media (max-width: 900px) {
+    transition: color 0.25s ease;
+}
 
-    .contenu-etape {
-        grid-template-columns: 1.8fr 1fr;
-        gap: 15px;
-    }
-
-    .photos-etape img {
-        height: 200px;
-    }
-
-    .galerie-etape video {
-        height: 260px;
-    }
-
-    .introduction h1 {
-        font-size: 29px;
-    }
+.liens-pied-page a:hover {
+    color: #C9AD82;
 }
